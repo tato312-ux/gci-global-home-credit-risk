@@ -1,0 +1,20 @@
+# Competition data, supplied course materials, and generated artifacts
+/input/
+/output/
+/README.ipynb
+/tutorial.zip
+/HomeCredit_columns_description.xlsx
+
+# Notebook and Python local state
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Local environment and credentials
+.env
+.venv/
+venv/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
